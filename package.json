@@ -46,7 +46,7 @@
     "@open-wc/testing": "^5.0.0",
     "@parcel/transformer-inline-string": "^2.16.4",
     "@testing-library/dom": "^10.4.2",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/chai": "^5.2.3",
     "@types/jsdom": "^30.0.0",
     "@types/mocha": "^10.0.10",
