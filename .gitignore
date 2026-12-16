@@ -8,6 +8,7 @@
 # You can whitelist files/folders with !, these will not be ignored.
 !*.json
 !*.ts
+!*.cjs
 !.prettierrc
 !.nycrc
 !eslint.config.mjs
@@ -22,6 +23,18 @@
 !mkdocs.yml
 !docs/**
 
+!scripts/
+!scripts/**
+!*.sh
+!*.mdc
+!.cursor/hooks.json
+!.cursor/rules/**
+!.cursor/skills/**
+!.cursor/hooks/**
+!.claude/skills/**
+
+!.claude/hooks/**
+!.claude/settings.json
 # Ignore folders.
 node_modules
 dist
@@ -29,3 +42,7 @@ coverage
 .vscode
 .DS_Store
 .nyc_output
+
+# Local-only notes
+RELEASE_NOTES.md
+TODO.md

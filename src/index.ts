@@ -2,6 +2,7 @@ import { PiHoleCard } from '@cards/card';
 import { SystemMetricsGraph } from '@cards/components/graph/system-metrics-graph';
 import { PauseComponent } from '@cards/components/pause/pause';
 import { PiHoleCardEditor } from '@cards/editor';
+import { getEntitySuggestion } from '@delegates/utils/entity-suggestion';
 import { version } from '../package.json';
 
 declare global {
@@ -33,6 +34,9 @@ globalThis.customCards.push({
 
   // URL for the card's documentation
   documentationURL: 'https://github.com/homeassistant-extras/pi-hole-card',
+
+  // Card-picker entity suggestion hook (Home Assistant 2026.6+)
+  getEntitySuggestion,
 });
 
 console.info(`%c🐱 Poat's Tools: pi-hole-card - ${version}`, 'color: #CFC493;');

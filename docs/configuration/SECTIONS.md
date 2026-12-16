@@ -32,7 +32,7 @@ collapsed_sections:
   - pause
 ```
 
-![Collapsible sections](assets/collapse.png)
+![Collapsible sections](assets/collapse.webp)
 
 ## Switch spacing
 
@@ -58,7 +58,7 @@ exclude_entities:
   - sensor.pi_hole_latest_data_refresh
 ```
 
-![Entity filtering](assets/filtering.png)
+![Entity filtering](assets/filtering.webp)
 
 ## Custom entity order
 
@@ -76,6 +76,6 @@ entity_order:
   - switch.pi_hole
 ```
 
-![Dividers (example 1)](assets/divider-1.png)
+![Dividers (example 1)](assets/divider-1.webp)
 
-![Dividers (example 2)](assets/divider-2.png)
+![Dividers (example 2)](assets/divider-2.webp)

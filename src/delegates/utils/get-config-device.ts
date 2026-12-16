@@ -1,4 +1,5 @@
 import type { DeviceRegistryEntry } from '@homeassistant-extras/hass/data/device/device_registry';
+import { isDeviceInConfigEntries } from '@homeassistant-extras/hass/delegates/retrievers/device';
 import type { HomeAssistant } from '@homeassistant-extras/hass/types';
 
 /**
@@ -21,6 +22,6 @@ export const getConfigDevice = async (
   }
 
   return Object.values(hass.devices).find((device: DeviceRegistryEntry) =>
-    device.config_entries.includes(registry.entry_id),
+    isDeviceInConfigEntries(device, [registry.entry_id]),
   );
 };

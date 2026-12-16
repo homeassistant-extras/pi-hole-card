@@ -55,13 +55,15 @@ describe('index.ts', () => {
     expect(globalThis.customCards).to.have.lengthOf(1);
 
     // Check device-card configuration
-    expect(globalThis.customCards![0]).to.deep.equal({
+    const card = globalThis.customCards![0] as Record<string, unknown>;
+    expect(card).to.include({
       type: 'pi-hole',
       name: 'Pi-hole Card',
       description: 'A card to summarize and control your Pi-hole instance.',
       preview: true,
       documentationURL: 'https://github.com/homeassistant-extras/pi-hole-card',
     });
+    expect(card.getEntitySuggestion).to.be.a('function');
   });
 
   it('should preserve existing cards when adding new card', () => {

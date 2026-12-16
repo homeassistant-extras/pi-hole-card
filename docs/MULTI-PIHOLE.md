@@ -32,11 +32,11 @@ Header status reflects the overall state:
 
 Example (partial):
 
-![Multi Pi-hole partial](assets/multi-pihole-partial.png)
+![Multi Pi-hole partial](assets/multi-pihole-partial.webp)
 
 Example (all running):
 
-![Multi Pi-hole all running](assets/multi-pihole-running.png)
+![Multi Pi-hole all running](assets/multi-pihole-running.webp)
 
 > [!NOTE]
 > With multiple Pi-hole instances, dashboard statistics are combined; switches from all instances appear in one list; header status reflects the combined state; some sections (e.g. additional metrics, system chart) may follow the **first** configured instance see [Features](FEATURES.md).

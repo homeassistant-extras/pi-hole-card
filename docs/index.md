@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pihole-card.png" alt="Pi-hole Card" width="640">
+  <img src="assets/pihole-card.webp" alt="Pi-hole Card" width="640">
 </p>
 
 # Pi-hole Card

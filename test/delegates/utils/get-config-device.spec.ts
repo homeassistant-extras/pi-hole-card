@@ -48,6 +48,21 @@ describe('get-config-device.ts', () => {
     expect(result?.id).to.equal('pi_hole_device_1');
   });
 
+  it('should match devices that only have config_entry_id (HA 2027.8+)', async () => {
+    mockHass.devices = {
+      pi_hole_device_2: {
+        id: 'pi_hole_device_2',
+        name: 'Pi-hole',
+        config_entry_id: 'pi_hole_config_entry_1',
+      },
+    } as unknown as Record<string, DeviceRegistryEntry>;
+    callWSStub.resolves([{ entry_id: 'pi_hole_config_entry_1' }]);
+
+    const result = await getConfigDevice(mockHass);
+
+    expect(result?.id).to.equal('pi_hole_device_2');
+  });
+
   it('should return undefined when no Pi-hole config entries exist', async () => {
     // Mock empty config entries response
     callWSStub

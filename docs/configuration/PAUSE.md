@@ -24,7 +24,7 @@ pause:
     - '4h:20m:69s'
 ```
 
-![Custom pause durations](assets/custom-pause.png)
+![Custom pause durations](assets/custom-pause.webp)
 
 ## Custom pause button action
 
@@ -42,7 +42,7 @@ pause:
     perform_action: script.your_pause_routine
 ```
 
-![Pause section](assets/pause.png)
+![Pause section](assets/pause.webp)
 
 ### Placeholders
 
@@ -61,9 +61,9 @@ If the value is **only** a single placeholder (optional whitespace), the card su
 
 Group pausing is enabled by default and can expose a dropdown to target a specific Pi or client group.
 
-![Group pause](assets/group-pause.gif)
+![Group pause](assets/group-pause.webp)
 
-![Pause Pi instance](assets/pi-pause.gif)
+![Pause Pi instance](assets/pi-pause.webp)
 
 If you prefer the legacy device-based pausing behavior (recommended in some multi-pi setups), disable group pausing with a feature flag:
 

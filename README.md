@@ -2,7 +2,7 @@
 
 _Complete Pi-hole monitoring and control for Home Assistant_
 
-![Pi-hole Card](docs/assets/pihole-card.png)
+![Pi-hole Card](docs/assets/pihole-card.webp)
 
 ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg?style=for-the-badge)](https://github.com/hacs/integration)
@@ -115,3 +115,4 @@ This project is protected under the MIT License. For more details, refer to the 
 - [x] **`Backwards compatibility`**: maintained Home Assistant integration backwards compatibility - thanks @ccheath, @ejpenney
 - [x] **`Group pause feature`**: enhanced pause functionality with group support - thanks @bastgau
 - [x] **`System metrics chart`**: visualize CPU and memory usage over time with customizable line styles - thanks me!
+- [x] **`Card picker suggestions`**: the Pi-hole card is suggested when you add a card from a Pi-hole entity (Home Assistant 2026.6+)

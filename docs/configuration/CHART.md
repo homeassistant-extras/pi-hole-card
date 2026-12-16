@@ -1,6 +1,6 @@
 # Chart configuration
 
-![System metrics chart example](assets/chart.gif)
+![System metrics chart example](assets/chart.webp)
 
 ## Options
 

@@ -33,8 +33,8 @@ theme:
     - content.code.copy
   icon:
     repo: fontawesome/brands/github
-  logo: assets/pihole-card.png
-  favicon: assets/pihole-card.png
+  logo: assets/pihole-card.webp
+  favicon: assets/pihole-card.webp
 
 plugins:
   - search

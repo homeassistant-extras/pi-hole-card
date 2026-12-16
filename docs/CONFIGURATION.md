@@ -41,7 +41,7 @@ device_id:
 3. Click "Show Code Editor" or "View YAML" to see the generated configuration
 4. Copy the `device_id` value for use in manual YAML configuration
 
-![Card editor](assets/editor.png)
+![Card editor](assets/editor.webp)
 
 ### Method 2: Devices Page
 
