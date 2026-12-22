@@ -98,9 +98,9 @@ describe('version-item.ts', () => {
       state: 'off',
       last_changed: '2024-01-01T00:00:00.000Z',
       last_updated: '2024-01-01T00:00:00.000Z',
-      translation_key: undefined,
+      translation_key: 'core_update_available',
       attributes: {
-        friendly_name: 'Pi-hole Core update',
+        friendly_name: 'Core-Update verfügbar',
         installed_version: 'v1.2.3',
         latest_version: 'v1.2.3',
         release_url: 'https://github.com/test-org/test-repo/releases/v1.2.3',
@@ -116,6 +116,9 @@ describe('version-item.ts', () => {
     // Test assertions for the container
     expect(el.classList.contains('version-item')).to.be.true;
     expect(el.classList.contains('update-available')).to.be.false;
+
+    // Localized entity name must not read as an available update
+    expect(el.querySelector('.version-label')?.textContent).to.equal('Core');
 
     // Test assertions - latest version should not be displayed
     const latestVersionEl = el.querySelector('.version-latest');

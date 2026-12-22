@@ -56,7 +56,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-lit": "^2.4.0",
     "eslint-plugin-wc": "^3.1.1",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jsdom": "^31.3.0",
     "mocha": "^12.0.3",
     "nyc": "^18.0.0",
@@ -67,10 +67,10 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
-    "@homeassistant-extras/hass": "^0.10.0",
+    "@homeassistant-extras/hass": "^0.11.0",
     "@lit/task": "^1.0.3",
     "chart.js": "^4.6.3",
     "fast-deep-equal": "^3.1.3",

@@ -3,6 +3,17 @@ import type { EntityInformation } from '@type/types';
 import { type TemplateResult, html } from 'lit';
 
 /**
+ * Labels by translation key. Entity names are localized and vary by integration
+ * (e.g. "Core-Update verfügbar"), which reads as if an update is available.
+ */
+const VERSION_LABELS: Record<string, string> = {
+  core_update_available: 'Core',
+  docker_update_available: 'Docker',
+  ftl_update_available: 'FTL',
+  web_update_available: 'Web interface',
+};
+
+/**
  * Creates a version info item
  * @param entity - The entity information
  * @returns TemplateResult
@@ -10,8 +21,9 @@ import { type TemplateResult, html } from 'lit';
 export const createVersionItem = (
   entity: EntityInformation,
 ): TemplateResult => {
-  // super hacky - but too lazy to hardcode the names
-  const label = entity.attributes.friendly_name.replace(' update', '');
+  const label =
+    VERSION_LABELS[entity.translation_key ?? ''] ??
+    entity.attributes.friendly_name.replace(' update', '');
   const hasUpdate = stateActive(entity, entity.state);
   const latestVersion = entity.attributes.latest_version;
   const installedVersion = entity.attributes.installed_version;
